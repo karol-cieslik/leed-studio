@@ -32,4 +32,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: LEED-Studio-Windows
+          retention-days: 3
           path: dist/
